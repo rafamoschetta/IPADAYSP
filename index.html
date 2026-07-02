@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPA Day SP 2026 — 8 de Agosto · Tendal da Lapa · São Paulo</title>
+<meta name="description" content="O maior festival de IPA artesanal do Brasil. 40 rótulos curadados, palco principal, Lado B e feira criativa. Tendal da Lapa, 8 de agosto de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Anton&family=Barlow+Condensed:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink-900:#0C0C0C; --ink-800:#131313; --ink-700:#1C1C1C; --ink-600:#262626;
+  --bone-100:#F2EEE8; --bone-200:#D9D3C8; --bone-300:#9C968B;
+  --rosa:#ED1A6E; --rosa-deep:#C8155C;
+  --ciano:#2ECBE6; --ciano-deep:#1AA9C2;
+  --amarelo:#F2D413; --amarelo-deep:#D4B500;
+  --roxo:#A24FD6; --roxo-deep:#7E36AD;
+  --vermelho:#D8201F;
+  --amber:#F5A623; --verde:#5a9e3a;
+  --fg: 'Bangers','Anton',sans-serif;
+  --fi: 'Anton','Arial Narrow',sans-serif;
+  --fb: 'Permanent Marker',cursive;
+  --fs: 'Barlow Condensed','Oswald',sans-serif;
+  --glow-r: 0 0 32px rgba(237,26,110,.5);
+  --glow-c: 0 0 32px rgba(46,203,230,.5);
+  --glow-y: 0 0 28px rgba(242,212,19,.45);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink-800);background-image:url('uploads/14327afb-f2dc-4411-a48d-dccbcd0b1675.png');background-size:cover;background-attachment:fixed;background-repeat:no-repeat;color:var(--bone-100);font-family:var(--fs);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block}
+
+/* ─── NAV ─── */
+#nav {
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:0 24px;
+  background:rgba(12,12,12,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(242,238,232,.07);
+}
+.nav-logo img{height:38px}
+.nav-links{display:flex;gap:2px;list-style:none}
+.nav-links a{
+  font-family:var(--fi);font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--bone-200);padding:6px 10px;border-radius:3px;transition:color .15s
+}
+.nav-links a:hover{color:var(--rosa)}
+.nav-patrocine{font-family:var(--fi);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--amarelo);padding:6px 10px;border-radius:3px;cursor:pointer;background:none;border:none;transition:color .15s}
+.nav-patrocine:hover{color:var(--amarelo-deep)}
+/* ─── PATROCINE MODAL ─── */
+#pat-modal{display:none;position:fixed;inset:0;z-index:2000;background:rgba(10,10,10,.94);backdrop-filter:blur(10px);align-items:center;justify-content:center;padding:24px}
+#pat-modal.on{display:flex}
+.pat-box{background:var(--ink-700);border:1px solid rgba(242,238,232,.1);border-radius:8px;padding:48px 44px;max-width:480px;width:100%;position:relative;text-align:center}
+.pat-x{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--bone-300);font-size:20px;cursor:pointer;font-family:var(--fi);transition:color .15s}
+.pat-x:hover{color:var(--bone-100)}
+.pat-title{font-family:var(--fg);font-size:clamp(28px,4vw,44px);text-transform:uppercase;color:var(--amarelo);line-height:.9;margin-bottom:20px}
+.pat-text{font-family:var(--fs);font-size:16px;color:var(--bone-200);line-height:1.6;margin-bottom:28px}
+.pat-btn{display:inline-block;font-family:var(--fi);font-size:14px;letter-spacing:.06em;text-transform:uppercase;background:var(--amarelo);color:var(--ink-900);padding:14px 32px;border-radius:4px;box-shadow:3px 3px 0 var(--amarelo-deep);transition:transform .08s;text-decoration:none}
+.pat-btn:hover{transform:translate(-1px,-1px)}
+.nav-cta{
+  font-family:var(--fi);font-size:13px;letter-spacing:.06em;text-transform:uppercase;
+  background:var(--rosa);color:var(--ink-900);padding:10px 20px;border-radius:4px;
+  white-space:nowrap;box-shadow:3px 3px 0 var(--rosa-deep);transition:transform .08s,box-shadow .08s
+}
+.nav-cta:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--rosa-deep)}
+.ham{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:4px}
+.ham span{display:block;width:22px;height:2px;background:var(--bone-100);border-radius:1px;transition:transform .2s,opacity .2s}
+.ham.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.ham.open span:nth-child(2){opacity:0}
+.ham.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+#mobnav{
+  display:none;position:fixed;top:60px;left:0;right:0;z-index:899;
+  background:rgba(12,12,12,.97);backdrop-filter:blur(16px);padding:16px 24px 28px;
+  border-bottom:1px solid rgba(242,238,232,.1)
+}
+#mobnav.open{display:block}
+#mobnav ul{list-style:none;display:flex;flex-direction:column;gap:0}
+#mobnav a{
+  font-family:var(--fi);font-size:22px;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--bone-100);display:block;padding:11px 0;
+  border-bottom:1px solid rgba(242,238,232,.07);transition:color .15s
+}
+#mobnav a:hover{color:var(--rosa)}
+
+/* ─── LAYOUT ─── */
+.wrap{max-width:1200px;margin:0 auto;padding:80px 28px}
+.wrap-narrow{max-width:900px;margin:0 auto;padding:80px 28px}
+.kicker{font-family:var(--fs);font-weight:600;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--bone-300);display:block;margin-bottom:10px}
+.sec-h{font-family:var(--fg);font-size:clamp(52px,7.5vw,100px);letter-spacing:.02em;text-transform:uppercase;line-height:.88}
+.sec-sub{font-family:var(--fs);font-size:clamp(15px,2vw,19px);color:var(--bone-300);line-height:1.55;max-width:560px;margin-top:12px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.reveal.vis{opacity:1;transform:none}
+
+/* ─── HERO ─── */
+#home{height:100vh;min-height:640px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--ink-900);background-image:url('uploads/14327afb-f2dc-4411-a48d-dccbcd0b1675-0ada8639.png');background-size:cover;background-position:center}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,10,10,.4) 0%,rgba(10,10,10,.7) 60%,rgba(10,10,10,.92) 100%)}
+.hero-play{
+  position:absolute;top:80px;right:28px;z-index:3;
+  width:46px;height:46px;border-radius:50%;border:2px solid rgba(242,238,232,.3);
+  background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;
+  color:var(--bone-100);font-size:14px;cursor:pointer;transition:background .2s
+}
+.hero-play:hover{background:rgba(255,255,255,.18)}
+.hero-c{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:14px;padding:0 24px;padding-top:60px}
+.hero-logo{width:min(400px,78vw);filter:drop-shadow(0 0 48px rgba(237,26,110,.45))}
+.hero-date{font-family:var(--fi);font-size:clamp(15px,2.5vw,26px);letter-spacing:.14em;text-transform:uppercase;color:var(--bone-100)}
+.hero-hrs{font-family:var(--fs);font-size:clamp(13px,1.6vw,16px);color:var(--bone-300);letter-spacing:.07em}
+.hero-btn{
+  display:inline-block;font-family:var(--fi);font-size:clamp(15px,2.2vw,20px);
+  letter-spacing:.07em;text-transform:uppercase;
+  background:var(--rosa);color:var(--ink-900);padding:15px 42px;border-radius:4px;
+  box-shadow:5px 5px 0 var(--rosa-deep),var(--glow-r);
+  animation:pulse 2.6s ease-in-out infinite;margin-top:6px
+}
+@keyframes pulse{0%,100%{box-shadow:5px 5px 0 var(--rosa-deep),0 0 22px rgba(237,26,110,.35)}50%{box-shadow:5px 5px 0 var(--rosa-deep),0 0 44px rgba(237,26,110,.65)}}
+.hero-lote{font-family:var(--fs);font-size:13px;color:var(--bone-300);letter-spacing:.04em}
+.countdown{display:flex;gap:20px}
+.cd-unit{display:flex;flex-direction:column;align-items:center;gap:3px}
+.cd-n{font-family:var(--fi);font-size:clamp(30px,5vw,54px);color:var(--ciano);line-height:1;text-shadow:var(--glow-c);min-width:56px;text-align:center}
+.cd-l{font-family:var(--fs);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-300)}
+.scroll-arrow{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:2;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;animation:bob 2.2s ease-in-out infinite}
+.scroll-arrow span{display:block;width:1px;height:36px;background:linear-gradient(to bottom,rgba(242,238,232,.35),transparent)}
+.scroll-arrow::after{content:'↓';font-family:var(--fi);font-size:12px;color:rgba(242,238,232,.35);letter-spacing:.1em}
+@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(7px)}}
+
+/* ─── VIDEO ─── */
+#aftermovie{background:rgba(12,12,12,.92);padding:64px 28px}
+.video-wrap{max-width:900px;margin:0 auto}
+.video-kicker{font-family:var(--fs);font-weight:600;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--bone-300);display:block;margin-bottom:12px;text-align:center}
+.video-title{font-family:var(--fg);font-size:clamp(32px,5vw,60px);text-transform:uppercase;color:var(--bone-100);text-align:center;line-height:.9;margin-bottom:28px}
+.video-title span{color:var(--rosa)}
+.video-frame{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:6px;box-shadow:0 0 48px rgba(237,26,110,.2);cursor:pointer;background:var(--ink-700);display:block;text-decoration:none;transition:box-shadow .2s}
+.video-frame:hover{box-shadow:0 0 64px rgba(237,26,110,.4)}
+.video-thumb{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--ink-900) 0%,rgba(237,26,110,.12) 100%)}
+.video-thumb-label{font-family:var(--fg);font-size:clamp(32px,5vw,64px);color:var(--bone-100);letter-spacing:.04em;text-transform:uppercase;opacity:.25}
+.video-thumb-sub{font-family:var(--fi);font-size:clamp(13px,1.5vw,18px);color:var(--bone-300);letter-spacing:.18em;text-transform:uppercase;margin-top:8px;opacity:.4}
+.video-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;background:rgba(237,26,110,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:#fff;transition:transform .2s,background .2s;pointer-events:none}
+.video-frame:hover .video-play{transform:translate(-50%,-50%) scale(1.1);background:var(--rosa)}
+#quiz{background:rgba(12,12,12,.88);border-bottom:1px solid rgba(242,238,232,.05)}
+.quiz-entry{text-align:center;padding:52px 24px}
+.quiz-label{font-family:var(--fs);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-300);margin-bottom:14px}
+.quiz-trigger{
+  font-family:var(--fi);font-size:17px;letter-spacing:.06em;text-transform:uppercase;
+  background:none;color:var(--rosa);border:2px solid var(--rosa);padding:14px 38px;
+  border-radius:4px;cursor:pointer;transition:background .15s,color .15s
+}
+.quiz-trigger:hover{background:var(--rosa);color:var(--ink-900)}
+.quiz-modal{display:none;position:fixed;inset:0;z-index:2000;background:rgba(10,10,10,.94);backdrop-filter:blur(10px);align-items:center;justify-content:center;padding:24px}
+.quiz-modal.on{display:flex}
+.quiz-box{background:var(--ink-700);border:1px solid rgba(242,238,232,.1);border-radius:8px;padding:44px 40px;max-width:540px;width:100%;position:relative}
+.quiz-x{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--bone-300);font-size:20px;cursor:pointer;font-family:var(--fi);transition:color .15s}
+.quiz-x:hover{color:var(--bone-100)}
+.qstep{display:none}
+.qstep.on{display:block}
+.quiz-q{font-family:var(--fg);font-size:clamp(26px,4vw,40px);color:var(--bone-100);text-transform:uppercase;margin-bottom:24px;line-height:.95}
+.quiz-opts{display:flex;flex-direction:column;gap:9px}
+.quiz-opt{
+  font-family:var(--fs);font-size:16px;font-weight:500;color:var(--bone-200);
+  background:var(--ink-600);border:1px solid rgba(242,238,232,.1);border-radius:4px;
+  padding:13px 16px;cursor:pointer;text-align:left;transition:border-color .15s,background .15s
+}
+.quiz-opt:hover{border-color:var(--rosa);background:rgba(237,26,110,.08);color:var(--bone-100)}
+.quiz-res{text-align:center}
+.qr-label{font-family:var(--fs);font-weight:600;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--bone-300);margin-bottom:8px}
+.qr-name{font-family:var(--fg);font-size:clamp(44px,8vw,72px);text-transform:uppercase;line-height:.88;margin-bottom:10px}
+.qr-desc{font-family:var(--fs);font-size:15px;color:var(--bone-300);line-height:1.5;margin-bottom:24px}
+.qr-cta{display:inline-block;font-family:var(--fi);font-size:16px;letter-spacing:.06em;text-transform:uppercase;background:var(--rosa);color:var(--ink-900);padding:14px 36px;border-radius:4px;box-shadow:4px 4px 0 var(--rosa-deep)}
+
+/* ─── INGRESSOS ─── */
+#ingressos{background:rgba(19,19,19,.90)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.tcard{background:var(--ink-700);border:1px solid rgba(242,238,232,.07);border-radius:6px;padding:28px 24px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.tcard::before{content:'';position:absolute;top:0;left:0;right:0;height:4px}
+.t-amber::before{background:var(--amber)} .t-verde::before{background:var(--verde)} .t-cyan::before{background:var(--ciano)}
+.t-label{font-family:var(--fi);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-300)}
+.t-name{font-family:var(--fg);font-size:clamp(34px,4.5vw,52px);text-transform:uppercase;line-height:.88}
+.t-name-img{width:calc(100% + 48px);max-width:none;height:auto;display:block;margin:-28px -24px 8px -24px;border-radius:5px 5px 0 0;mix-blend-mode:normal}
+.t-amber .t-name{color:var(--amber)} .t-verde .t-name{color:var(--verde)} .t-cyan .t-name{color:var(--ciano)}
+.t-sub{font-family:var(--fs);font-size:13px;color:var(--bone-300);margin-top:-6px}
+.t-feats{list-style:none;display:flex;flex-direction:column;gap:7px;flex:1}
+.t-feats li{font-family:var(--fs);font-size:14px;color:var(--bone-200);display:flex;align-items:flex-start;gap:8px}
+.t-feats li::before{content:'—';color:var(--bone-300);flex-shrink:0}
+.t-price{font-family:var(--fi);font-size:clamp(30px,4vw,42px);line-height:1}
+.t-amber .t-price{color:var(--amber)} .t-verde .t-price{color:var(--verde)} .t-cyan .t-price{color:var(--ciano)}
+.t-note{font-family:var(--fs);font-size:12px;color:var(--bone-300);min-height:18px}
+.t-btn{display:block;font-family:var(--fi);font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:12px 16px;border-radius:4px;transition:transform .08s;margin-top:auto}
+.t-amber .t-btn{background:var(--amber);color:var(--ink-900);box-shadow:3px 3px 0 #b87a14}
+.t-verde .t-btn{background:var(--verde);color:var(--ink-900);box-shadow:3px 3px 0 #3c6827}
+.t-cyan .t-btn{background:var(--ciano);color:var(--ink-900);box-shadow:3px 3px 0 var(--ciano-deep)}
+.t-btn:hover{transform:translate(-1px,-1px)}
+.fichas-note{font-family:var(--fs);font-size:13px;color:var(--bone-300);margin-top:18px;line-height:1.55;font-style:italic;border-left:2px solid rgba(242,238,232,.12);padding-left:14px}
+.bgbanner{
+  margin-top:24px;background:var(--ink-700);border:2px solid var(--rosa);border-radius:6px;
+  padding:28px 36px;display:flex;align-items:center;justify-content:space-between;gap:28px;
+  box-shadow:var(--glow-r)
+}
+.bg-left h3{font-family:var(--fg);font-size:clamp(28px,4vw,48px);color:var(--rosa);text-transform:uppercase;line-height:.9}
+.bg-left p{font-family:var(--fs);font-size:15px;color:var(--bone-200);margin-top:7px;line-height:1.5}
+.bg-left small{font-family:var(--fs);font-size:12px;color:var(--bone-300);font-style:italic}
+.bg-btn{flex-shrink:0;font-family:var(--fi);font-size:13px;letter-spacing:.05em;text-transform:uppercase;background:var(--rosa);color:var(--ink-900);padding:13px 26px;border-radius:4px;white-space:nowrap;box-shadow:3px 3px 0 var(--rosa-deep);transition:transform .08s}
+.bg-btn:hover{transform:translate(-1px,-1px)}
+.fichas-extra{margin-top:18px;background:var(--ink-700);border:2px solid var(--amarelo);border-radius:6px;padding:24px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:var(--glow-y)}
+.fichas-extra-left h4{font-family:var(--fg);font-size:clamp(22px,3vw,34px);text-transform:uppercase;color:var(--amarelo);line-height:1}
+.fichas-extra-left p{font-family:var(--fs);font-size:14px;color:var(--bone-200);margin-top:8px;line-height:1.55;max-width:520px}
+.fichas-extra-btn{flex-shrink:0;font-family:var(--fi);font-size:13px;letter-spacing:.05em;text-transform:uppercase;background:var(--amarelo);color:var(--ink-900);padding:13px 26px;border-radius:4px;white-space:nowrap;box-shadow:3px 3px 0 var(--amarelo-deep);transition:transform .08s;text-decoration:none;display:inline-block}
+.fichas-extra-btn:hover{transform:translate(-1px,-1px)}
+@media(max-width:600px){.fichas-extra{flex-direction:column;text-align:center}}
+.ctable{width:100%;border-collapse:collapse;margin-top:36px}
+.ctable th{font-family:var(--fi);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--bone-300);padding:10px 14px;border-bottom:1px solid rgba(242,238,232,.1);text-align:center}
+.ctable th:first-child{text-align:left}
+.ctable td{font-family:var(--fs);font-size:14px;color:var(--bone-200);padding:9px 14px;border-bottom:1px solid rgba(242,238,232,.04);text-align:center}
+.ctable td:first-child{text-align:left;color:var(--bone-300)}
+.yes{color:var(--ciano);font-weight:700} .no{color:var(--bone-300);opacity:.3}
+.lote-bar{display:flex;align-items:center;gap:14px;margin-top:28px;flex-wrap:wrap}
+.lote-bar span{font-family:var(--fi);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--bone-300);white-space:nowrap}
+.pb{flex:1;min-width:100px;height:5px;background:var(--ink-600);border-radius:3px;overflow:hidden}
+.pb-fill{height:100%;width:0;background:linear-gradient(90deg,var(--rosa),var(--amarelo));border-radius:3px;transition:width 1.8s ease}
+.lote-bar em{font-family:var(--fs);font-size:12px;font-style:normal;color:var(--amarelo);white-space:nowrap}
+
+/* ─── PROGRAMAÇÃO ─── */
+#programacao{background:rgba(12,12,12,.88)}
+.prog-grid{display:grid;grid-template-columns:1fr 1fr;margin-top:44px}
+.prog-palco{padding:48px 44px;background:var(--ink-800);border:1px solid rgba(242,238,232,.06)}
+.prog-ladob{padding:48px 44px;background:var(--ink-700);border:1px solid rgba(242,238,232,.06);border-left:3px solid var(--roxo)}
+.prog-title{font-family:var(--fg);font-size:clamp(36px,5vw,64px);text-transform:uppercase;line-height:.88;margin-bottom:6px}
+.prog-palco .prog-title{color:var(--amarelo)}
+.prog-ladob .prog-title{color:var(--roxo)}
+.lineup-ph{margin-top:28px;padding:24px;background:rgba(242,212,19,.04);border:1px dashed rgba(242,212,19,.22);border-radius:4px;font-family:var(--fs);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--bone-300);text-align:center}
+.ladob-tag{font-family:var(--fb);font-size:clamp(14px,1.8vw,20px);color:var(--roxo);margin:14px 0 0;line-height:1.3}
+.ladob-spec{font-family:var(--fi);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--bone-300);margin-top:12px}
+.ladob-desc{font-family:var(--fs);font-size:15px;color:var(--bone-300);line-height:1.65;margin-top:12px}
+.ladob-pill{display:inline-block;margin-top:16px;font-family:var(--fs);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--roxo);border:1px solid var(--roxo);padding:5px 12px;border-radius:999px}
+.ladob-img{margin-top:24px;height:150px;background:rgba(162,79,214,.06);border:1px dashed rgba(162,79,214,.22);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--fs);font-size:12px;color:rgba(162,79,214,.35);letter-spacing:.1em;text-transform:uppercase}
+.prog-img{width:calc(100% + 88px);margin:28px -44px -48px -44px;height:220px;object-fit:cover;object-position:center 30%;display:block}
+
+/* ─── CERVEJARIAS ─── */
+#cervejarias{background:rgba(12,12,12,.88)}
+.brew-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:36px}
+.brew-item{background:var(--ink-700);border:1px solid rgba(242,238,232,.06);border-radius:5px;display:flex;flex-direction:column;align-items:center;overflow:hidden;transition:border-color .2s}
+.brew-item:hover{border-color:rgba(46,203,230,.3)}
+.brew-logo-wrap{width:100%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:var(--ink-800);overflow:hidden}
+.brew-logo-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.brew-name{font-family:var(--fi);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--bone-300);padding:10px 8px;text-align:center;width:100%}
+.brew-name.soon{color:rgba(242,238,232,.12)}
+.brew-soon-wrap{width:100%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:var(--ink-800)}
+.brew-soon-icon{font-family:var(--fi);font-size:28px;color:rgba(242,238,232,.06)}
+.excl-section{margin-top:52px}
+.excl-title{font-family:var(--fg);font-size:clamp(22px,3.5vw,40px);color:var(--ciano);text-transform:uppercase;margin-bottom:20px}
+.excl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.excl-card{background:var(--ink-700);border:1px solid rgba(46,203,230,.14);border-radius:5px;padding:22px}
+.excl-name{font-family:var(--fi);font-size:19px;text-transform:uppercase;color:var(--ciano)}
+.excl-style{font-family:var(--fs);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ciano);opacity:.55;margin-top:2px}
+.excl-brew{font-family:var(--fs);font-size:13px;font-weight:600;color:var(--bone-300);margin-top:6px}
+.excl-desc{font-family:var(--fs);font-size:13px;color:var(--bone-300);line-height:1.5;margin-top:7px}
+.brew-micro{margin-top:20px;font-family:var(--fs);font-size:13px;color:var(--bone-300);font-style:italic;text-align:center}
+
+/* ─── GASTRONOMIA ─── */
+#alimentacao{background:rgba(12,12,12,.88)}
+.food-hero{width:100%;height:auto;object-fit:contain;border-radius:6px;margin-top:32px;display:block;filter:brightness(.92)}
+.food-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:36px}
+.food-card{background:var(--ink-700);border:1px solid rgba(242,238,232,.06);border-radius:5px;overflow:hidden}
+.food-img{height:130px;background:var(--ink-600);display:flex;align-items:center;justify-content:center;font-family:var(--fs);font-size:11px;color:rgba(242,238,232,.15);letter-spacing:.1em;text-transform:uppercase}
+.food-body{padding:18px}
+.food-name{font-family:var(--fi);font-size:18px;text-transform:uppercase;color:var(--bone-100)}
+.food-spec{font-family:var(--fs);font-size:13px;color:var(--bone-300);margin-top:3px}
+.food-pair{display:flex;gap:8px;margin-top:10px;padding:9px 11px;background:rgba(46,203,230,.05);border-left:2px solid var(--ciano);border-radius:0 3px 3px 0}
+.pair-lbl{font-family:var(--fs);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ciano);white-space:nowrap;margin-top:1px;font-weight:600}
+.pair-txt{font-family:var(--fs);font-size:12px;color:var(--bone-300);line-height:1.4}
+.food-micro{margin-top:20px;font-family:var(--fb);font-size:clamp(14px,2vw,18px);color:var(--bone-300);text-align:center;opacity:.7}
+
+/* ─── TENDAL ─── */
+#tendal{background:rgba(12,12,12,.88)}
+.tendal-hero{position:relative;height:460px;display:flex;align-items:flex-end;padding:44px 48px}
+.tendal-full-img{width:100%;max-width:1200px;height:auto;display:block;margin:0 auto;padding:0 28px;box-sizing:border-box}
+.tendal-caption{padding:32px 48px 0}
+.tendal-ph{position:absolute;inset:0;background:var(--ink-900);display:flex;align-items:center;justify-content:center;font-family:var(--fs);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:rgba(242,238,232,.12)}
+.tendal-ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center}
+.tendal-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,.92) 0%,rgba(10,10,10,.35) 55%,transparent 100%)}
+.tendal-q{position:relative;z-index:2;font-family:var(--fb);font-size:clamp(18px,2.5vw,28px);color:var(--bone-100);max-width:660px;line-height:1.3}
+.tendal-q em{color:var(--ciano);font-style:normal}
+.tendal-sub{position:relative;z-index:2;font-family:var(--fi);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bone-300);margin-top:10px}
+.tendal-cards{display:grid;grid-template-columns:repeat(4,1fr)}
+.tcard-item{padding:30px 26px;border-right:1px solid rgba(242,238,232,.07);border-top:1px solid rgba(242,238,232,.07)}
+.tcard-img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:3px;margin-bottom:16px;filter:grayscale(15%)}
+.tcard-map{display:block;width:100%;aspect-ratio:3/4;border-radius:3px;margin-bottom:16px;border:none;filter:invert(90%) hue-rotate(180deg) saturate(0.8);opacity:.85}
+.tcard-item:last-child{border-right:none}
+.tcard-title{font-family:var(--fg);font-size:clamp(18px,2.2vw,26px);color:var(--ciano);text-transform:uppercase;margin-bottom:10px}
+.tcard-txt{font-family:var(--fs);font-size:14px;color:var(--bone-300);line-height:1.6}
+.tendal-cta{text-align:center;padding:40px 24px;border-top:1px solid rgba(242,238,232,.05)}
+.btn-map{display:inline-block;font-family:var(--fi);font-size:14px;letter-spacing:.07em;text-transform:uppercase;color:var(--ciano);border:2px solid var(--ciano);padding:13px 30px;border-radius:4px;transition:background .15s,color .15s}
+.btn-map:hover{background:var(--ciano);color:var(--ink-900)}
+
+/* ─── ECONOMIA ─── */
+#economia{background:rgba(19,19,19,.88)}
+.eco-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-top:36px}
+.eco-item{background:var(--ink-700);border:1px solid rgba(242,238,232,.06);border-radius:5px;overflow:hidden}
+.eco-img{height:110px;background:var(--ink-600)}
+.eco-body{padding:14px}
+.eco-name{font-family:var(--fi);font-size:15px;text-transform:uppercase;color:var(--bone-100)}
+.eco-desc{font-family:var(--fs);font-size:12px;color:var(--bone-300);margin-top:3px;line-height:1.4}
+.copo-dest{margin-top:44px;padding:36px 40px;background:var(--ink-700);border:2px solid var(--amarelo);border-radius:6px;display:flex;align-items:center;gap:40px;box-shadow:var(--glow-y)}
+.copo-ph{width:140px;height:190px;flex-shrink:0;background:var(--ink-600);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:var(--fs);font-size:11px;color:var(--bone-300);letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:10px}
+.copo-info h3{font-family:var(--fg);font-size:clamp(30px,4.5vw,52px);text-transform:uppercase;color:var(--amarelo);line-height:.88}
+.copo-info p{font-family:var(--fs);font-size:15px;color:var(--bone-200);line-height:1.55;margin-top:10px}
+.eco-micro{margin-top:16px;font-family:var(--fb);font-size:15px;color:var(--bone-300);font-style:italic;text-align:right;opacity:.65}
+.em-breve{margin-top:40px;padding:40px 32px;border:1px dashed rgba(242,238,232,.15);border-radius:6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.em-breve-tag{font-family:var(--fi);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--bone-300)}
+.em-breve-txt{font-family:var(--fi);font-size:clamp(18px,2.5vw,26px);letter-spacing:.03em;text-transform:uppercase;color:var(--bone-100)}
+.em-breve-sub{font-family:var(--fs);font-size:14px;color:var(--bone-300);max-width:480px;line-height:1.55}
+
+/* ─── ORGANIZADOR ─── */
+#organizador{background:rgba(12,12,12,.88)}
+.org-layout{display:grid;grid-template-columns:260px 1fr;gap:52px;align-items:start;margin-top:36px}
+.org-ph{aspect-ratio:3/4;background:var(--ink-700);border:1px solid rgba(242,238,232,.08);border-radius:4px;overflow:hidden}
+.org-ph img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}color:var(--bone-300);letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:14px}
+.org-name{font-family:var(--fg);font-size:clamp(40px,5.5vw,68px);text-transform:uppercase;line-height:.88;margin-bottom:16px}
+.org-name span{color:var(--rosa)}
+.org-text{font-family:var(--fs);font-size:16px;color:var(--bone-200);line-height:1.65}
+.org-ig{display:inline-flex;align-items:center;gap:9px;margin-top:20px;font-family:var(--fs);font-size:15px;font-weight:600;color:var(--rosa);transition:opacity .15s}
+.org-ig:hover{opacity:.75}
+.org-ig-micro{display:block;font-family:var(--fs);font-size:12px;color:var(--bone-300);margin-top:5px;letter-spacing:.03em}
+
+/* ─── FAQ ─── */
+#faq{background:rgba(19,19,19,.90)}
+.faq-list{margin-top:36px;border:1px solid rgba(242,238,232,.08);border-radius:6px;overflow:hidden}
+.faq-item{border-bottom:1px solid rgba(242,238,232,.06)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:20px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;font-family:var(--fi);font-size:clamp(15px,1.8vw,19px);letter-spacing:.025em;text-transform:uppercase;color:var(--bone-100);transition:background .15s}
+.faq-q:hover{background:rgba(242,238,232,.025)}
+.faq-q.on{color:var(--ciano)}
+.faq-icon{width:20px;height:20px;flex-shrink:0;border:1px solid rgba(242,238,232,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--bone-300);transition:transform .25s,border-color .15s,color .15s}
+.faq-q.on .faq-icon{transform:rotate(45deg);border-color:var(--ciano);color:var(--ciano)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a.on{max-height:1200px}
+.faq-a p{padding:0 26px 20px;font-family:var(--fs);font-size:15px;color:var(--bone-300);line-height:1.65}
+
+/* ─── FOOTER ─── */
+footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
+.foot-inner{max-width:1200px;margin:0 auto;padding:52px 28px 36px}
+.foot-top{display:flex;align-items:flex-start;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.foot-logo img{height:44px}
+.foot-date{font-family:var(--fi);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--bone-300);margin-top:10px}
+.foot-links{display:flex;flex-direction:column;gap:7px}
+.foot-links a{font-family:var(--fs);font-size:14px;color:var(--bone-300);transition:color .15s}
+.foot-links a:hover{color:var(--rosa)}
+.foot-cta a{display:inline-block;font-family:var(--fi);font-size:15px;letter-spacing:.06em;text-transform:uppercase;background:var(--rosa);color:var(--ink-900);padding:14px 30px;border-radius:4px;box-shadow:4px 4px 0 var(--rosa-deep);transition:transform .08s}
+.foot-cta a:hover{transform:translate(-1px,-1px)}
+.foot-bot{margin-top:36px;padding-top:18px;border-top:1px solid rgba(242,238,232,.05);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.foot-copy{font-family:var(--fs);font-size:12px;color:var(--bone-300)}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:960px){
+  .nav-links{display:none}.ham{display:flex}
+  .tgrid{grid-template-columns:1fr}
+  .bgbanner{flex-direction:column;text-align:center}
+  .prog-grid{grid-template-columns:1fr}
+  .tendal-cards{grid-template-columns:1fr 1fr}
+  .tcard-item{border-right:none;border-bottom:1px solid rgba(242,238,232,.07)}
+  .copo-dest{flex-direction:column;align-items:flex-start;gap:20px}
+  .copo-ph{width:100%;height:180px}
+  .org-layout{grid-template-columns:1fr}
+  .org-ph{max-width:180px;aspect-ratio:1}
+  .foot-top{flex-direction:column}
+}
+@media(max-width:600px){
+  .wrap,.wrap-narrow{padding:56px 18px}
+  .tendal-hero{height:300px;padding:24px 20px}
+  .tendal-cards{grid-template-columns:1fr}
+  .quiz-box{padding:32px 22px}
+  .countdown{gap:12px}
+  .cd-n{min-width:44px}
+  .hero-c{gap:10px}
+}
+</style>
+<template id="__bundler_thumbnail" data-bg-color="#131313">
+  <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+    <rect width="800" height="500" fill="#131313"/>
+    <rect x="0" y="0" width="800" height="500" fill="url(#grad)" opacity="0.4"/>
+    <defs>
+      <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#ED1A6E;stop-opacity:0.5"/>
+        <stop offset="100%" style="stop-color:#2ECBE6;stop-opacity:0.3"/>
+      </linearGradient>
+    </defs>
+    <!-- Hop circle -->
+    <circle cx="400" cy="220" r="90" fill="none" stroke="#ED1A6E" stroke-width="3" opacity="0.8"/>
+    <circle cx="400" cy="220" r="70" fill="none" stroke="#ED1A6E" stroke-width="1.5" opacity="0.4"/>
+    <!-- IPA text -->
+    <text x="400" y="240" font-family="Arial Black, sans-serif" font-size="52" font-weight="900" fill="#F2EEE8" text-anchor="middle" letter-spacing="6">IPA</text>
+    <!-- DAY SP -->
+    <text x="400" y="278" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ED1A6E" text-anchor="middle" letter-spacing="10">DAY SP</text>
+    <!-- Date bar -->
+    <rect x="260" y="340" width="280" height="34" rx="3" fill="#ED1A6E"/>
+    <text x="400" y="363" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#131313" text-anchor="middle" letter-spacing="3">8 DE AGOSTO · 2026</text>
+  </svg>
+</template>
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav id="nav">
+  <div class="nav-logo"><a href="#home"><img src="assets/logo-ipaday-sp.png" alt="IPA Day SP"></a></div>
+  <ul class="nav-links">
+    <li><a href="#ingressos">Ingressos</a></li>
+    <li><a href="#programacao">Programação</a></li>
+    <li><a href="#cervejarias">Cervejarias</a></li>
+    <li><a href="#alimentacao">Gastronomia</a></li>
+    <li><a href="#tendal">O Tendal</a></li>
+    <li><a href="#economia">FEIRA CRIATIVA</a></li>
+    <li><a href="IPA Day SP - Fotos.html">Fotos</a></li>
+    <li><button class="nav-patrocine" id="patBtn">Patrocine</button></li>
+    <li><a href="uploads/inscricao (1).html" style="color:var(--ciano)">Seja um voluntário</a></li>
+  </ul>
+  <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="nav-cta">GARANTA SEU INGRESSO</a>
+  <button class="ham" id="hamBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</nav>
+<div id="mobnav">
+  <ul>
+    <li><a href="#ingressos" class="mnl">Ingressos</a></li>
+    <li><a href="#programacao" class="mnl">Programação</a></li>
+    <li><a href="#cervejarias" class="mnl">Cervejarias</a></li>
+    <li><a href="#alimentacao" class="mnl">Gastronomia</a></li>
+    <li><a href="#tendal" class="mnl">O Tendal</a></li>
+    <li><a href="#economia" class="mnl">Lado B</a></li>
+    <li><a href="IPA Day SP - Fotos.html" class="mnl">Fotos</a></li>
+    <li><a href="#" class="mnl" id="patBtnMob" style="color:var(--amarelo)">Patrocine</a></li>
+    <li><a href="uploads/inscricao (1).html" class="mnl" style="color:var(--ciano)">Seja um voluntário</a></li>
+  </ul>
+</div>
+
+<!-- ─── PATROCINE MODAL ─── -->
+<div id="pat-modal">
+  <div class="pat-box">
+    <button class="pat-x" id="patClose">✕</button>
+    <h2 class="pat-title">Sua marca tem<br>lugar nessa história.</h2>
+    <p class="pat-text">Fale com a gente e conheça as oportunidades de patrocínio do IPA Day SP 2026.</p>
+    <a href="mailto:rafa@ipaday.com.br" class="pat-btn">FALAR COM A GENTE ↗</a>
+  </div>
+</div>
+<section id="home" data-screen-label="Hero">
+  <div class="hero-bg"></div>
+  <div class="hero-ov" style="background-size: auto"></div>
+  <div class="hero-c">
+    <img src="assets/logo-ipaday-sp.png" alt="IPA Day SP" class="hero-logo">
+    <p class="hero-date">8 DE AGOSTO · TENDAL DA LAPA · SÃO PAULO</p>
+    <p class="hero-hrs">14h às 22h &nbsp;·&nbsp; BeerGeek a partir das 13h</p>
+    <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="hero-btn">GARANTA SEU INGRESSO</a>
+    <p class="hero-lote">Lote 2 em andamento &nbsp;·&nbsp; a partir de R$ 69,90</p>
+    <div class="countdown">
+      <div class="cd-unit"><span class="cd-n" id="cdD">00</span><span class="cd-l">Dias</span></div>
+      <div class="cd-unit"><span class="cd-n" id="cdH">00</span><span class="cd-l">Horas</span></div>
+      <div class="cd-unit"><span class="cd-n" id="cdM">00</span><span class="cd-l">Minutos</span></div>
+      <div class="cd-unit"><span class="cd-n" id="cdS">00</span><span class="cd-l">Segundos</span></div>
+    </div>
+  </div>
+  <a href="#quiz" class="scroll-arrow" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<!-- ─── AFTERMOVIE ─── -->
+<section id="aftermovie" data-screen-label="Aftermovie">
+  <div class="video-wrap">
+    <span class="video-kicker">Edição 2025</span>
+    <h2 class="video-title">COMO FOI O <span>ÚLTIMO</span></h2>
+    <div class="video-frame" id="videoBox" style="cursor:pointer">
+      <img src="https://img.youtube.com/vi/IoCBeLpWPFU/maxresdefault.jpg" alt="IPA Day SP 2025 Aftermovie" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:6px;opacity:.85">
+      <div class="video-play">&#9654;</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── QUIZ ─── -->
+<section id="quiz" data-screen-label="Quiz">
+  <div class="quiz-entry">
+    <p class="quiz-label">Ainda em dúvida?</p>
+    <button class="quiz-trigger" id="qOpen">DESCOBRIR MEU INGRESSO</button>
+  </div>
+</section>
+<div class="quiz-modal" id="qModal">
+  <div class="quiz-box">
+    <button class="quiz-x" id="qClose">✕</button>
+    <div class="qstep on" id="qs1">
+      <p class="quiz-q">Como você curte um festival de cerveja?</p>
+      <div class="quiz-opts">
+        <button class="quiz-opt" data-s="1" data-v="A">A) Experimento tudo que posso</button>
+        <button class="quiz-opt" data-s="1" data-v="B">B) Escolho alguns e vou fundo</button>
+        <button class="quiz-opt" data-s="1" data-v="C">C) Vou mais pelo ambiente</button>
+      </div>
+    </div>
+    <div class="qstep" id="qs2">
+      <p class="quiz-q">Com quem você vai?</p>
+      <div class="quiz-opts">
+        <button class="quiz-opt" data-s="2" data-v="A">A) Sozinho ou com a galera cervejeira</button>
+        <button class="quiz-opt" data-s="2" data-v="B">B) Casal — um bebe, o outro nem tanto</button>
+        <button class="quiz-opt" data-s="2" data-v="C">C) Grupo misto — tem de tudo</button>
+      </div>
+    </div>
+    <div class="qstep" id="qs3">
+      <p class="quiz-q">O que mais te atrai no IPA Day SP?</p>
+      <div class="quiz-opts">
+        <button class="quiz-opt" data-s="3" data-v="A">A) A curadoria de 40 rótulos</button>
+        <button class="quiz-opt" data-s="3" data-v="B">B) O Tendal, a música, a arte</button>
+        <button class="quiz-opt" data-s="3" data-v="C">C) O Lado B e a feira criativa</button>
+      </div>
+    </div>
+    <div class="qstep" id="qs-res">
+      <div class="quiz-res">
+        <p class="qr-label">Seu ingresso é</p>
+        <p class="qr-name" id="qrName">COPO CHEIO</p>
+        <p class="qr-desc" id="qrDesc"></p>
+        <a id="qrCta" href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="qr-cta">QUERO ESSE ↗</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── INGRESSOS ─── -->
+<section id="ingressos" data-screen-label="Ingressos">
+  <div class="wrap">
+    <span class="kicker">Ingressos</span>
+    <h2 class="sec-h">QUAL TIPO DE IPA DAY <span style="color:var(--rosa)">É O SEU?</span></h2>
+    <p class="sec-sub">Pela primeira vez, cabe todo mundo! Escolha o seu ingresso ideal, todos incluem o copo de vidro colecionável e água à vontade.</p>
+    <div class="tgrid">
+      <div class="tcard t-amber reveal">
+        <img src="uploads/geração de arquivos (4).png" alt="Copo Cheio" class="t-name-img">
+        <p class="t-label">Para quem quer beber todas!</p>
+        <p class="t-sub">A experiência completa</p>
+        <ul class="t-feats"><li>50 Fichas de degustação</li><li>Copo colecionável</li><li>Água à vontade</li></ul>
+        <p class="t-price">R$ 289,90</p>
+        <p class="t-note">Lote 3 será R$ 309,90 — garante agora</p>
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
+      </div>
+      <div class="tcard t-verde reveal" style="transition-delay:.1s">
+        <img src="uploads/geração de arquivos (7).png" alt="Meio Copo" class="t-name-img">
+        <p class="t-label">Para quem quer curtir com equilíbrio!</p>
+        <p class="t-sub">O equilíbrio certo</p>
+        <ul class="t-feats"><li>25 Fichas de degustação</li><li>Copo colecionável</li><li>Água à vontade</li></ul>
+        <p class="t-price">R$ 179,90</p>
+        <p class="t-note">&nbsp;</p>
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
+      </div>
+      <div class="tcard t-cyan reveal" style="transition-delay:.2s">
+        <img src="uploads/geração de arquivos (6).png" alt="Copo Seco" class="t-name-img">
+        <p class="t-label">Para quem vai para acompanhar a galera!</p>
+        <p class="t-sub">A entrada perfeita</p>
+        <ul class="t-feats"><li>Sem fichas inclusas</li><li>Copo colecionável</li><li>Água à vontade</li><li>Fichas de degustação avulsas no evento</li></ul>
+        <p class="t-price">R$ 69,90</p>
+        <p class="t-note">&nbsp;</p>
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
+      </div>
+    </div>
+    <p class="fichas-note reveal">Cada ficha de degustação dá direito a uma dose de 120ml. As cervejas custarão de 1 a 3 fichas cada, sendo 3 fichas as com mais de 8,5% ABV.</p>
+    <div class="bgbanner reveal">
+      <div class="bg-left">
+        <h3>BEERGEEK<br><span style="font-size:.55em;color:var(--bone-300)">CHEGUE ANTES</span></h3>
+        <p>+R$ 30 em qualquer ingresso · Entrada às 13h · Fila zero · A primeira IPA do dia é sua</p>
+        <small>62 pessoas já escolheram o BeerGeek. São Paulo não espera.</small>
+      </div>
+      <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="bg-btn">ADICIONE AO SEU INGRESSO ↗</a>
+    </div>
+    <div class="fichas-extra reveal">
+      <div class="fichas-extra-left">
+        <h4>FICHAS EXTRA!</h4>
+        <p>Customize ainda mais a sua experiência, adicionando um pacote de fichas extra, no momento da compra do ingresso, com até <strong style="color:var(--amarelo)">40% de desconto</strong>.</p>
+      </div>
+      <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="fichas-extra-btn">ADICIONAR FICHAS ↗</a>
+    </div>
+    <table class="ctable reveal">
+      <thead>
+        <tr>
+          <th></th>
+          <th style="color:var(--amber)">Copo Cheio</th>
+          <th style="color:var(--verde)">Meio Copo</th>
+          <th style="color:var(--ciano)">Copo Seco</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Fichas de degustação</td><td><span class="yes">50</span></td><td><span class="yes">25</span></td><td><span class="no">—</span></td></tr>
+        <tr><td>Copo colecionável</td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td>Água à vontade</td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td>Horário de entrada</td><td>14h</td><td>14h</td><td>14h</td></tr>
+        <tr><td>BeerGeek (+R$30)</td><td>Disponível</td><td>Disponível</td><td>Disponível</td></tr>
+      </tbody>
+    </table>
+    <div class="lote-bar reveal">
+      <span>Lote 2</span>
+      <div class="pb"><div class="pb-fill" id="pbFill"></div></div>
+      <em>⚡ Lote 3 será mais caro</em>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROGRAMAÇÃO ─── -->
+<section id="programacao" data-screen-label="Programação">
+  <div class="wrap">
+    <span class="kicker">8 de agosto · 14h às 22h</span>
+    <h2 class="sec-h">PROGRAMAÇÃO</h2>
+  </div>
+  <div class="prog-grid">
+    <div class="prog-palco">
+      <h3 class="prog-title">PALCO PRINCIPAL</h3>
+      <p style="font-family:var(--fs);font-size:13px;color:var(--bone-300);letter-spacing:.08em;text-transform:uppercase">4 atrações ao longo do dia</p>
+      <p class="ladob-tag" style="color:var(--amarelo)">"São Paulo toca em todo lugar. A gente trouxe isso pro palco."</p>
+      <p class="ladob-spec">4 bandas · set completo · palco aberto · das 14h às 22h</p>
+      <p class="ladob-desc">Uma seleção de bandas e um garimpo dos maiores talentos que se apresentam nas calçadas, ônibus e metrôs da cidade ocupam o palco durante todo o festival. Música que nasce na rua e merece palco de verdade.</p>
+      <img src="uploads/WhatsApp Image 2026-06-18 at 16.43.39.jpeg" alt="Palco Principal IPA Day SP" class="prog-img">
+    </div>
+    <div class="prog-ladob">
+      <h3 class="prog-title">LADO B</h3>
+      <p class="ladob-tag">"O que não toca no rádio. A experiência que você descobre quando vira o disco."</p>
+      <p class="ladob-spec">1 DJ · 2 artistas · bar exclusivo · espaço intimista</p>
+      <p class="ladob-desc">Um festival dentro do festival. Enquanto o palco principal move a multidão, o Lado B segura quem quer mais profundidade — na música, no drink, na conversa.</p>
+      <img src="uploads/WhatsApp Image 2026-06-18 at 16.43.38.jpeg" alt="Lado B IPA Day SP" class="prog-img">
+    </div>
+  </div>
+</section>
+
+<!-- ─── CERVEJARIAS ─── -->
+<section id="cervejarias" data-screen-label="Cervejarias">
+  <div class="wrap">
+    <img src="uploads/b7304087-1999-4d3c-bf23-e02730841c97.png" alt="Curadoria Cervejeira IPA Day SP" class="food-hero reveal">
+    <span class="kicker">Curadoria</span>
+    <h2 class="sec-h">40 RÓTULOS
+30 CERVEJARIAS CONVIDADAS.</h2>
+    <p class="sec-sub">40 rótulos, 30 IPAs criadas exclusivamente para o IPA Day SP 2026. Não é catálogo. É curadoria. Cervejarias só entram por convite.</p>
+    <div class="brew-grid">
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Baldog.png" alt="Baldog" loading="lazy"></div><p class="brew-name">Baldog</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Bigstep Brewing.png" alt="Bigstep Brewing" loading="lazy"></div><p class="brew-name">Bigstep Brewing</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/central.png" alt="Central" loading="lazy"></div><p class="brew-name">Central</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Cervejaria Campinas-8a476c5f.png" alt="Cervejaria Campinas" loading="lazy"></div><p class="brew-name">Cervejaria Campinas</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Chainsaw-55ab429f.png" alt="Chainsaw" loading="lazy"></div><p class="brew-name">Chainsaw</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Cloudy.png" alt="Cloudy" loading="lazy"></div><p class="brew-name">Cloudy</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Confia na Mari.png" alt="Confia na Mari" loading="lazy"></div><p class="brew-name">Confia na Mari</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Crazy Brewers-69e0aabf.png" alt="Crazy Brewers" loading="lazy"></div><p class="brew-name">Crazy Brewers</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Croma-1e1fc4e5.png" alt="Croma" loading="lazy"></div><p class="brew-name">Croma</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Dádiva-eb7c3d43.png" alt="Dádiva" loading="lazy"></div><p class="brew-name">Dádiva</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Dogma-e3c8f9da.png" alt="Dogma" loading="lazy"></div><p class="brew-name">Dogma</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Dos Moret.png" alt="Dos Moret" loading="lazy"></div><p class="brew-name">Dos Moret</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Geezer-d863d2a0.png" alt="Geezer" loading="lazy"></div><p class="brew-name">Geezer</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Geometric Brewing.png" alt="Geometric Brewing" loading="lazy"></div><p class="brew-name">Geometric Brewing</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Juan Caloto.png" alt="Juan Caloto" loading="lazy"></div><p class="brew-name">Juan Caloto</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Leuven.png" alt="Leuven" loading="lazy"></div><p class="brew-name">Leuven</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Locals Only-68f85d86.png" alt="Locals Only" loading="lazy"></div><p class="brew-name">Locals Only</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Mafiosa-538dcd1f.png" alt="Mafiosa" loading="lazy"></div><p class="brew-name">Mafiosa</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Menze Brewing.png" alt="Menze Brewing" loading="lazy"></div><p class="brew-name">Menze Brewing</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Photo Beer-9ac92cab.png" alt="Photo Beer" loading="lazy"></div><p class="brew-name">Photo Beer</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Racing-c826b4f2.png" alt="Racing Brewing Co." loading="lazy"></div><p class="brew-name">Racing Brewing Co.</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/sampler.png" alt="Sampler" loading="lazy"></div><p class="brew-name">Sampler</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/SBC Cervejaria-785e9c81.png" alt="SBC Cervejaria" loading="lazy"></div><p class="brew-name">SBC Cervejaria</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Schornstein.png" alt="Schornstein" loading="lazy"></div><p class="brew-name">Schornstein</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Smoked Brew.png" alt="Smoked Brew" loading="lazy"></div><p class="brew-name">Smoked Brew</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/SP-330-559c8961.png" alt="SP-330" loading="lazy"></div><p class="brew-name">SP-330</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Tarantino-4979bc44.png" alt="Tarantino" loading="lazy"></div><p class="brew-name">Tarantino</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Trilha.png" alt="Trilha" loading="lazy"></div><p class="brew-name">Trilha</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Trimudas-ca081051.png" alt="Triângulo das Bermudas" loading="lazy"></div><p class="brew-name">Triângulo das Bermudas</p></div>
+      <div class="brew-item reveal"><div class="brew-logo-wrap"><img src="uploads/Unicorn.png" alt="Unicorn" loading="lazy"></div><p class="brew-name">Unicorn</p></div>
+    </div>
+    <div class="excl-section reveal" style="display:none">
+      <p class="excl-title">RÓTULOS EXCLUSIVOS 2026</p>
+      <div class="excl-grid">
+        <div class="excl-card"><p class="excl-name">CONCRETO VERDE</p><p class="excl-style">West Coast IPA</p><p class="excl-brew">A confirmar</p><p class="excl-desc">Resina, pinho e finalização mineral — feita para São Paulo.</p></div>
+        <div class="excl-card"><p class="excl-name">GRAFITE CÍTRICO</p><p class="excl-style">Hazy IPA</p><p class="excl-brew">A confirmar</p><p class="excl-desc">Tropical e turva. Um copo de verão no coração do asfalto.</p></div>
+        <div class="excl-card"><p class="excl-name">LAPA 1938</p><p class="excl-style">New England IPA</p><p class="excl-brew">A confirmar</p><p class="excl-desc">Criada em homenagem ao Tendal da Lapa. Frutada, cremosa, histórica.</p></div>
+        <div class="excl-card"><p class="excl-name">LADO B SESSION</p><p class="excl-style">Session IPA</p><p class="excl-brew">A confirmar</p><p class="excl-desc">Leve na álcool, pesada no aroma. O copo do Lado B.</p></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── GASTRONOMIA ─── -->
+<section id="alimentacao" data-screen-label="Gastronomia">
+  <div class="wrap">
+    <img src="uploads/11d3c355-bf52-43e0-80ac-61aa8f7bbdb6.png" alt="Praça Gastronômica IPA Day SP" class="food-hero reveal">
+    <span class="kicker">Gastronomia de rua</span>
+    <h2 class="sec-h" style="text-align: left">A HARMONIZAÇÃO<br><span style="color:var(--amarelo)">PERFEITA.</span></h2>
+    <p class="sec-sub">O prato certo pro copo certo. Selecionada tão cuidadosamente quanto a cerveja.</p>
+    <div class="em-breve reveal">
+      <p class="em-breve-tag">Em breve</p>
+      <p class="em-breve-txt">Confira em breve os pontos de alimentação</p>
+      <p class="em-breve-sub">A seleção gastronômica está sendo finalizada. Em breve divulgaremos todos os food trucks e opções presentes no evento.</p>
+    </div>
+    <div class="food-grid" style="display:none">
+      <div class="food-card reveal">
+        <div class="food-img">[ Food truck — foto em breve ]</div>
+        <div class="food-body">
+          <p class="food-name">SPOK BURGERS</p>
+          <p class="food-spec">Smash burger artesanal · carne angus</p>
+          <div class="food-pair"><span class="pair-lbl">Combina&nbsp;com</span><span class="pair-txt">West Coast IPA · notas cítricas + gordura da carne</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal" style="transition-delay:.08s">
+        <div class="food-img">[ Food truck — foto em breve ]</div>
+        <div class="food-body">
+          <p class="food-name">TEMAKI PAULISTANO</p>
+          <p class="food-spec">Temakis autorais · frutos do mar</p>
+          <div class="food-pair"><span class="pair-lbl">Combina&nbsp;com</span><span class="pair-txt">Hazy IPA · tropical + umami do peixe</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal" style="transition-delay:.16s">
+        <div class="food-img">[ Food truck — foto em breve ]</div>
+        <div class="food-body">
+          <p class="food-name">COZINHA MINEIRA</p>
+          <p class="food-spec">Comfort food · porção generosa</p>
+          <div class="food-pair"><span class="pair-lbl">Combina&nbsp;com</span><span class="pair-txt">Session IPA · leveza que não briga com o tempero</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal" style="transition-delay:.24s">
+        <div class="food-img">[ Food truck — foto em breve ]</div>
+        <div class="food-body">
+          <p class="food-name">VERDE GRILL</p>
+          <p class="food-spec">Culinária plant-based · grelhados</p>
+          <div class="food-pair"><span class="pair-lbl">Combina&nbsp;com</span><span class="pair-txt">New England IPA · doçura de frutas + ervas frescas</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── TENDAL ─── -->
+<section id="tendal" data-screen-label="O Tendal da Lapa">
+  <img src="uploads/ChatGPT Image 18 de jun. de 2026, 18_01_11.png" alt="Tendal da Lapa" class="tendal-full-img">
+  <div class="tendal-caption">
+    <p class="tendal-q">Enquanto outros festivais alugam um galpão, a gente escolheu a <em>única galeria de arte urbana pública</em> de São Paulo.</p>
+    <p class="tendal-sub">Centro Cultural Tendal da Lapa · Lapa, SP · Patrimônio histórico tombado · 1938</p>
+  </div>
+  <div class="tendal-cards">
+    <div class="tcard-item reveal">
+      <img src="uploads/images (2).jpg" alt="Keith Haring" class="tcard-img">
+      <p class="tcard-title">Keith Haring · 1984</p>
+      <p class="tcard-txt">Mural original pintado um ano após a Bienal de SP. Restaurado em 2019/2020 e catalogado pela Keith Haring Foundation. Enquanto outros festivais brigam por painéis instagramáveis, o IPA Day SP entrega um Keith Haring real.</p>
+    </div>
+    <div class="tcard-item reveal" style="transition-delay:.1s">
+      <img src="uploads/WhatsApp Image 2026-06-18 at 11.24.15.jpeg" alt="Galeria de Arte Urbana" class="tcard-img">
+      <p class="tcard-title">Galeria de Arte Urbana</p>
+      <p class="tcard-txt">Primeira galeria de arte urbana em espaço público de SP. Murais de Alex Senna, Enivo, Sapiens. A arte não é decoração — é acervo.</p>
+    </div>
+    <div class="tcard-item reveal" style="transition-delay:.2s">
+      <img src="uploads/WhatsApp Image 2026-06-18 at 11.24.15 (1).jpeg" alt="Art déco 1938" class="tcard-img" style="object-position:center center">
+      <p class="tcard-title">Art déco · 1938</p>
+      <p class="tcard-txt">Patrimônio tombado pelo CONPRESP. O cenário foi construído 84 anos antes do festival existir.</p>
+    </div>
+    <div class="tcard-item reveal" style="transition-delay:.3s">
+      <iframe
+        class="tcard-map"
+        src="https://maps.google.com/maps?saddr=Centro+Cultural+Tendal+da+Lapa,+Rua+Guaicurus+1000,+Lapa,+São+Paulo&daddr=Estação+Lapa+CPTM,+Lapa,+São+Paulo&output=embed&dirflg=w"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Trajeto Tendal da Lapa — Estação Lapa CPTM"
+      ></iframe>
+      <p class="tcard-title">5 min da Estação Lapa · CPTM</p>
+      <p class="tcard-txt">Bebe o quanto quiser. O trem te leva pra casa. Linha 8 — trens até 1h da manhã aos sábados.</p>
+    </div>
+  </div>
+  <div class="tendal-cta">
+    <a href="https://maps.app.goo.gl/qwfto3rraeA86DsTA" target="_blank" rel="noopener" class="btn-map">COMO CHEGAR ↗</a>
+  </div>
+</section>
+
+<!-- ─── ECONOMIA CRIATIVA ─── -->
+<section id="economia" data-screen-label="Economia Criativa">
+  <div class="wrap">
+    <img src="uploads/600e9544-5e68-4599-b7c4-a20ec681c1bc.png" alt="Feira Criativa IPA Day SP" class="food-hero reveal">
+    <span class="kicker">Feira</span>
+    <h2 class="sec-h">ECONOMIA<br><span style="color:var(--amarelo)">CRIATIVA</span></h2>
+    <p class="sec-sub">Arte, design, moda, artesanato de rua. Produção independente de São Paulo reunida em um só dia.</p>
+    <div class="em-breve reveal">
+      <p class="em-breve-tag">Em breve</p>
+      <p class="em-breve-txt">Confira em breve as marcas que estarão presentes</p>
+      <p class="em-breve-sub">A feira de economia criativa está sendo curada. Em breve divulgaremos todos os artistas, designers e marcas independentes que estarão no IPA Day SP 2026.</p>
+    </div>
+    <div class="copo-dest reveal" style="display:none">
+      <div class="copo-ph">Copo Colecionável<br>2026</div>
+      <div class="copo-info">
+        <h3>O COPO DA<br>EDIÇÃO 2026</h3>
+        <p>Criado por artista grafiteiro paulistano — edição única, incluso em todos os ingressos. Arte que você leva pra casa e usa no próximo IPA Day.</p>
+        <p style="font-family:var(--fs);font-size:13px;color:var(--bone-300);margin-top:8px;font-style:italic">[Artista a anunciar em breve]</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section id="faq" data-screen-label="FAQ">
+  <div class="wrap-narrow">
+    <span class="kicker">Dúvidas frequentes</span>
+    <h2 class="sec-h">SUA PRIMEIRA<br><span style="color:var(--ciano)">VEZ?</span></h2>
+    <p class="sec-sub" style="margin-bottom:0">Sem problema.</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Como funciona o sistema de fichas?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>O IPA Day 2026 estreia o sistema de fichas. Cada ingresso já vem com uma quantidade de fichas de cerveja, que você troca pelos rótulos que quiser nos bares do festival.</p><p>Cada ficha equivale a 120ml de cerveja. O valor em fichas de cada rótulo varia conforme o estilo e a cervejaria:</p><p>1 ficha — cervejas com até 5% de ABV ou de cervejarias menos conhecidas<br>2 fichas — cervejas com até 8,5% de ABV<br>3 fichas — cervejas do Lado B ou com mais de 8,5% de ABV</p><p>Na prática, você monta a sua própria experiência: prova bastante coisa diferente e fica no controle do que vai beber. Todos os ingressos incluem copo de vidro colecionável e água à vontade.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Posso comprar fichas extras no evento?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Pode, sim — e tem duas formas.</p><p><strong style="color:var(--bone-100)">Na compra do ingresso:</strong> você adiciona pacotes de fichas extras com até 40% de desconto. É a maneira mais econômica de garantir mais cerveja — sai bem mais em conta do que comprar no dia.</p><p><strong style="color:var(--bone-100)">No evento:</strong> acabaram as fichas e bateu vontade? É só comprar fichas avulsas nos pontos de venda dentro do festival. Elas seguem a mesma tabela: 1 ficha para cervejas até 5% ABV, 2 fichas até 8,5% ABV, e 3 fichas para cervejas do Lado B ou acima de 8,5% ABV.</p><p>Dá certo pra todo mundo: do Copo Cheio que quer estender a experiência ao Copo Seco que decidiu experimentar uma cerveja no dia.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Menores de idade podem entrar?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Sim — e essa é uma das grandes novidades de 2026. Pela primeira vez na história do IPA Day, menores de idade podem entrar acompanhados dos pais ou responsável legal. O novo formato do festival abriu espaço para isso.</p><p>A venda e o consumo de bebida alcoólica seguem permitidos apenas para maiores de 18 anos, mediante apresentação de documento com foto.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">O que está incluso no ingresso?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Todos os ingressos dão direito a copo de vidro colecionável e água à vontade. O que muda entre eles é a quantidade de fichas de cerveja:</p><p><strong style="color:var(--amber)">COPO CHEIO</strong> — 50 fichas. Para quem quer aproveitar a curadoria a fundo e provar muitos rótulos.<br><strong style="color:var(--verde)">MEIO COPO</strong> — 25 fichas. Equilíbrio entre experiência e consumo.<br><strong style="color:var(--ciano)">COPO SECO</strong> — sem fichas inclusas. A entrada para quem vai pela vibe: música, gastronomia de rua, arte urbana e o Lado B. Fichas avulsas disponíveis no local — ou adicione um pacote com até 40% de desconto na compra.</p><p>Quer turbinar a chegada? Confira o upgrade BeerGeek no momento da compra.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">O que é o BeerGeek e como adiciono?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>O BeerGeek é o upgrade de acesso antecipado. Com ele, você entra às 13h, uma hora antes da abertura geral (14h).</p><p>É fila zero no bar, o festival ainda respirando e a primeira IPA do dia na sua mão. Status de quem leva cerveja a sério.</p><p>Você adiciona o BeerGeek no momento da compra, em qualquer tipo de ingresso. É só marcar o upgrade antes de finalizar o pedido.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como chegar no Tendal da Lapa?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Centro Cultural Tendal da Lapa<br>R. Guaicurus, 1100 — Água Branca, São Paulo - SP, 05033-002</p><p><strong style="color:var(--bone-100)">De trem:</strong> a Estação Lapa (CPTM) fica a cerca de 5 minutos a pé. Aos sábados, os trens circulam até por volta de 1h da manhã — dá para curtir o festival até o fim sem preocupação com a volta.</p><p><strong style="color:var(--bone-100)">De ônibus:</strong> o Terminal Lapa, pertinho do espaço, reúne 18 linhas que atendem diversas regiões da cidade.</p><p><strong style="color:var(--bone-100)">De carro ou app:</strong> a região é de fácil acesso. Vindo de Uber/99, oriente o motorista pelo endereço acima.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── VOLUNTÁRIOS ─── -->
+<section id="voluntarios" data-screen-label="Voluntários">
+  <div class="wrap" style="padding: 80px 28px 10px">
+    <img src="uploads/61e41ee4-dbe6-4ffe-bb0b-d5aafe638735.png" alt="Seja um Voluntário IPA Day SP 2026" class="food-hero reveal">
+  </div>
+  <div class="wrap" style="padding: 40px 28px 80px; background:#000; border-radius:0 0 6px 6px; margin-top:0">
+    <span class="kicker">Faça parte</span>
+    <h2 class="sec-h">Manche o seu currículo<br><span style="color:var(--ciano)">de cerveja!</span></h2>
+    <p class="sec-sub">Chegou a hora de fazer parte do time de voluntários do IPA Day SP 2026. Venha para o lado de trás do balcão entregar cultura cervejeira para milhares de lupulomaníacos paulistas.</p>
+    <a href="uploads/inscricao (1).html" class="btn-cta reveal" style="margin-top:32px;display:inline-block">QUERO SER VOLUNTÁRIO →</a>
+  </div>
+</section>
+
+<!-- ─── ORGANIZADOR ─── -->
+<section id="organizador" data-screen-label="Organizador">
+  <div class="wrap">
+    <span class="kicker">Quem está por trás</span>
+    <div class="org-layout reveal">
+      <div class="org-ph"><img src="uploads/WhatsApp Image 2026-06-18 at 18.27.36.jpeg" alt="Rafa Moschetta"></div>
+      <div>
+        <h2 class="org-name"><span>Rafa</span><br>Moschetta</h2>
+        <p class="org-text">O IPA Day nasceu em 2012 em um depósito da Cervejaria Colorado, em Ribeirão Preto — numa época em que IPA artesanal era assunto de nicho no Brasil. Rafa Moschetta fundou o festival e construiu o circuito que hoje passa por 6 cidades em 5 estados. Cada cervejaria confirmada no IPA Day SP passa pela sua curadoria. Cada rótulo exclusivo começa numa conversa com um mestre-cervejeiro.</p>
+        <a href="https://instagram.com/rafamoschetta" target="_blank" rel="noopener" class="org-ig">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          @RafaMoschetta
+        </a>
+        <span class="org-ig-micro">Bastidores, curadoria e canal direto com a comunidade.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <div class="foot-logo"><a href="#home"><img src="assets/logo-ipaday-sp.png" alt="IPA Day SP"></a></div>
+        <p class="foot-date">8 de agosto de 2026 · Tendal da Lapa · São Paulo</p>
+      </div>
+      <div class="foot-links">
+        <a href="https://instagram.com/ipadaysp" target="_blank" rel="noopener">Instagram @ipadaysp</a>
+        <a href="https://instagram.com/rafamoschetta" target="_blank" rel="noopener">Instagram @RafaMoschetta</a>
+        <a href="https://maps.app.goo.gl/YBLp72HEjHR7qfcX7" target="_blank" rel="noopener">Como chegar</a>
+        <a href="mailto:imprensa@ipaday.com.br">Imprensa: imprensa@ipaday.com.br</a>
+        <a href="IPA Day SP - Fotos.html">Fotos da edição 2025</a>
+      </div>
+      <div class="foot-cta">
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener">GARANTA SEU INGRESSO ↗</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <p class="foot-copy">IPA Day Brasil © 2026 &nbsp;·&nbsp; ipaday.com.br</p>
+      <p class="foot-copy" style="opacity:.5">Evento para maiores de 18 anos · Beba com moderação</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── Countdown ──
+const TARGET = new Date('2026-08-08T14:00:00-03:00');
+function tick() {
+  const diff = TARGET - Date.now();
+  if (diff <= 0) { document.querySelector('.countdown').innerHTML = '<p style="font-family:var(--fi);color:var(--rosa);letter-spacing:.1em;font-size:20px">ACONTECENDO AGORA!</p>'; return; }
+  const d = Math.floor(diff/86400000), r1 = diff%86400000;
+  const h = Math.floor(r1/3600000), r2 = r1%3600000;
+  const m = Math.floor(r2/60000), s = Math.floor((r2%60000)/1000);
+  const pad = n => String(n).padStart(2,'0');
+  document.getElementById('cdD').textContent = pad(d);
+  document.getElementById('cdH').textContent = pad(h);
+  document.getElementById('cdM').textContent = pad(m);
+  document.getElementById('cdS').textContent = pad(s);
+}
+tick(); setInterval(tick,1000);
+
+// ── Hamburger ──
+const hamBtn = document.getElementById('hamBtn');
+const mobnav = document.getElementById('mobnav');
+hamBtn.addEventListener('click', () => {
+  hamBtn.classList.toggle('open');
+  mobnav.classList.toggle('open');
+});
+document.querySelectorAll('.mnl').forEach(a => a.addEventListener('click', () => {
+  hamBtn.classList.remove('open'); mobnav.classList.remove('open');
+}));
+
+// ── Quiz ──
+const qOpen = document.getElementById('qOpen');
+const qClose = document.getElementById('qClose');
+const qModal = document.getElementById('qModal');
+const votes = {};
+qOpen.addEventListener('click', () => qModal.classList.add('on'));
+qClose.addEventListener('click', () => { qModal.classList.remove('on'); resetQuiz(); });
+qModal.addEventListener('click', e => { if (e.target === qModal) { qModal.classList.remove('on'); resetQuiz(); }});
+document.querySelectorAll('.quiz-opt').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const s = btn.dataset.s, v = btn.dataset.v;
+    votes[s] = v;
+    document.getElementById('qs'+s).classList.remove('on');
+    const next = parseInt(s)+1;
+    const nextEl = document.getElementById('qs'+next) || document.getElementById('qs-res');
+    if (nextEl) {
+      nextEl.classList.add('on');
+      if (nextEl.id === 'qs-res') showResult();
+    }
+  });
+});
+function showResult() {
+  const aCount = Object.values(votes).filter(v=>v==='A').length;
+  const bCount = Object.values(votes).filter(v=>v==='B').length;
+  const cCount = Object.values(votes).filter(v=>v==='C').length;
+  let name, color, desc;
+  if (aCount >= 2) { name='COPO CHEIO'; color='var(--amber)'; desc='Você quer mergulhar fundo. 50 fichas, copo na mão, 40 rótulos pela frente — vai em frente.'; }
+  else if (bCount >= 2) { name='MEIO COPO'; color='var(--verde)'; desc='Equilíbrio perfeito. 25 fichas bem escolhidas valem mais do que 50 mal aproveitadas.'; }
+  else { name='COPO SECO'; color='var(--ciano)'; desc='Você vem pelo Tendal, pela música, pela arte e pela feira. As fichas avulsas cuidam do resto.'; }
+  document.getElementById('qrName').textContent = name;
+  document.getElementById('qrName').style.color = color;
+  document.getElementById('qrDesc').textContent = desc;
+}
+function resetQuiz() {
+  ['qs1','qs2','qs3','qs-res'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.classList.toggle('on', id === 'qs1');
+  });
+  Object.keys(votes).forEach(k => delete votes[k]);
+}
+
+// ── Brewery grid (static HTML) ──
+
+// ── Economia grid ──
+const artistas = [
+  {n:'Artista 01',d:'Grafite e arte urbana'},{n:'Artista 02',d:'Moda independente'},
+  {n:'Artista 03',d:'Design e ilustração'},{n:'Artista 04',d:'Artesanato de rua'},
+  {n:'A confirmar',d:'Em breve'},{n:'A confirmar',d:'Em breve'}
+];
+const eg = document.getElementById('ecoGrid');
+artistas.forEach(a => {
+  if (!eg) return;
+  const d = document.createElement('div'); d.className='eco-item reveal';
+  d.innerHTML = `<div class="eco-img"></div><div class="eco-body"><p class="eco-name">${a.n}</p><p class="eco-desc">${a.d}</p></div>`;
+  eg.appendChild(d);
+});
+
+// ── Scroll reveal ──
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); obs.unobserve(e.target); }});
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+// ── Progress bar ──
+const pbObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { document.getElementById('pbFill').style.width='62%'; pbObs.unobserve(e.target); }});
+}, { threshold: 0.5 });
+const pb = document.getElementById('pbFill');
+if (pb) pbObs.observe(pb.parentElement);
+
+// ── Video player ──
+const videoBox = document.getElementById('videoBox');
+if (videoBox) {
+  videoBox.addEventListener('click', () => {
+    videoBox.style.cursor = 'default';
+    videoBox.innerHTML = '<iframe src="https://www.youtube.com/embed/IoCBeLpWPFU?autoplay=1&rel=0&color=white&modestbranding=1" title="IPA Day SP 2025 — Aftermovie Oficial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border-radius:6px"></iframe>';
+  });
+}
+
+// ── Patrocine modal ──
+const patModal = document.getElementById('pat-modal');
+document.getElementById('patBtn').addEventListener('click', () => patModal.classList.add('on'));
+document.getElementById('patClose').addEventListener('click', () => patModal.classList.remove('on'));
+patModal.addEventListener('click', e => { if (e.target === patModal) patModal.classList.remove('on'); });
+document.getElementById('patBtnMob').addEventListener('click', e => { e.preventDefault(); patModal.classList.add('on'); hamBtn.classList.remove('open'); mobnav.classList.remove('open'); });
+
+// ── FAQ accordion ──
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const isOpen = btn.classList.contains('on');
+    document.querySelectorAll('.faq-q').forEach(b => { b.classList.remove('on'); b.nextElementSibling.classList.remove('on'); });
+    if (!isOpen) { btn.classList.add('on'); btn.nextElementSibling.classList.add('on'); }
+  });
+});
+</script>
+</body>
+</html>
+
+<style id="__om-edit-overrides">
+#cervejarias :is(h1,h2,h3,h4,h5,h6) >div { color: rgb(242, 238, 232) !important }
+#cervejarias :is(h1,h2,h3,h4,h5,h6) :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,span,a,em,strong,small,td,th,caption) >:is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,span,a,em,strong,small,td,th,caption) { color: rgb(46, 203, 230) !important }
+#cervejarias :is(h1,h2,h3,h4,h5,h6) :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,span,a,em,strong,small,td,th,caption) >:is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,blockquote,figcaption,label,span,a,em,strong,small,td,th,caption) { color: rgb(255, 255, 255) !important }
+</style>
