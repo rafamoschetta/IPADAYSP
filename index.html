@@ -117,6 +117,26 @@ img{display:block}
 @keyframes pulse{0%,100%{box-shadow:5px 5px 0 var(--rosa-deep),0 0 22px rgba(237,26,110,.35)}50%{box-shadow:5px 5px 0 var(--rosa-deep),0 0 44px rgba(237,26,110,.65)}}
 .hero-lote{font-family:var(--fs);font-size:13px;color:var(--bone-300);letter-spacing:.04em}
 .countdown{display:flex;gap:20px}
+/* ─── POPUP 2027 ─── */
+#byeModal{position:fixed;inset:0;z-index:9999;overflow:auto;background-color:var(--ink-900);background-image:linear-gradient(rgba(10,10,10,.55),rgba(10,10,10,.8)),url('uploads/14327afb-f2dc-4411-a48d-dccbcd0b1675.png');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;padding:16px}
+#byeModal.off{display:none}
+.bye-card{position:relative;width:min(560px,100%);margin:auto;background:rgba(19,19,19,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:2px solid var(--rosa);border-radius:8px;box-shadow:var(--glow-r);padding:44px 36px 36px;text-align:center}
+.bye-x{position:absolute;top:12px;right:14px;background:none;border:0;color:var(--bone-300);font-size:20px;cursor:pointer;padding:6px}
+.bye-x:hover{color:var(--bone-100)}
+.bye-logo{height:72px;width:auto;margin:0 auto 18px;display:block}
+.bye-h{font-family:var(--fg);font-weight:400;font-size:clamp(38px,7vw,58px);line-height:.92;letter-spacing:.02em;text-transform:uppercase;color:var(--ciano);text-shadow:var(--glow-c)}
+.bye-sub{font-family:var(--fb);font-size:clamp(24px,4.5vw,34px);color:var(--amarelo);margin-top:10px}
+.bye-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin-top:28px}
+.bye-btn{display:block;text-align:center;font-family:var(--fi);font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:15px 20px;border-radius:4px;transition:transform .08s}
+.bye-btn:hover{transform:translate(-1px,-1px)}
+.bye-zap{background:#25D366;color:var(--ink-900);box-shadow:4px 4px 0 #128C4A}
+.bye-tk{background:var(--rosa);color:var(--ink-900);box-shadow:4px 4px 0 var(--rosa-deep)}
+.bye-ghost{color:var(--bone-100);border:2px solid rgba(242,238,232,.35);padding:13px 18px}
+.bye-ghost:hover{border-color:var(--amarelo);color:var(--amarelo)}
+.bye-back{background:none;border:0;font-family:var(--fs);font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--bone-300);cursor:pointer;padding:8px;text-decoration:underline;text-underline-offset:4px}
+.bye-back:hover{color:var(--bone-100)}
+@media(max-width:600px){.bye-card{padding:40px 20px 24px}}
+
 .cd-unit{display:flex;flex-direction:column;align-items:center;gap:3px}
 .cd-n{font-family:var(--fi);font-size:clamp(30px,5vw,54px);color:var(--ciano);line-height:1;text-shadow:var(--glow-c);min-width:56px;text-align:center}
 .cd-l{font-family:var(--fs);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-300)}
@@ -400,6 +420,21 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
 <body>
 
 <!-- ─── NAV ─── -->
+<div id="byeModal" role="dialog" aria-modal="true" aria-labelledby="byeTitle">
+  <div class="bye-card">
+    <button type="button" class="bye-x" id="byeX" aria-label="Fechar e acessar o site de 2026">✕</button>
+    <img src="assets/logo-ipaday-sp.png" alt="IPA Day SP" class="bye-logo">
+    <h2 class="bye-h" id="byeTitle">Muito obrigado, Hopheads!!</h2>
+    <p class="bye-sub">Nos vemos em 2027!!!</p>
+    <div class="bye-actions">
+      <a href="https://chat.whatsapp.com/FouJVHIOS29FGjVOQ1K8LE?s=sw&amp;p=i&amp;iam=2" target="_blank" rel="noopener" class="bye-btn bye-zap">Entre no grupo da Comunidade</a>
+      <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="bye-btn bye-tk">Compre seu ingresso da pré-venda</a>
+      <a href="https://drive.google.com/drive/folders/1s8E1T6pKNKIGPC8PktYNcd1f3TKW1u4d?usp=sharing" target="_blank" rel="noopener" class="bye-btn bye-ghost">Baixe as fotos de 2026</a>
+      <button type="button" class="bye-back" id="byeBack">Acessar o site de 2026 →</button>
+    </div>
+  </div>
+</div>
+<script>(function(){var m=document.getElementById('byeModal');function close(){m.classList.add('off');document.documentElement.style.overflow='';}document.documentElement.style.overflow='hidden';document.getElementById('byeX').addEventListener('click',close);document.getElementById('byeBack').addEventListener('click',close);m.addEventListener('click',function(e){if(e.target===m)close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();</script>
 <nav id="nav">
   <div class="nav-logo"><a href="#home"><img src="assets/logo-ipaday-sp.png" alt="IPA Day SP"></a></div>
   <ul class="nav-links">
@@ -413,7 +448,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
     <li><button class="nav-patrocine" id="patBtn">Patrocine</button></li>
     <li><a href="uploads/inscricao (1).html" style="color:var(--ciano)">Seja um voluntário</a></li>
   </ul>
-  <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="nav-cta">GARANTA SEU INGRESSO</a>
+  <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="nav-cta">GARANTA SEU INGRESSO</a>
   <button class="ham" id="hamBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
 </nav>
 <div id="mobnav">
@@ -446,7 +481,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
     <img src="assets/logo-ipaday-sp.png" alt="IPA Day SP" class="hero-logo">
     <p class="hero-date">8 DE AGOSTO · TENDAL DA LAPA · SÃO PAULO</p>
     <p class="hero-hrs">14h às 22h &nbsp;·&nbsp; BeerGeek a partir das 13h</p>
-    <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="hero-btn">GARANTA SEU INGRESSO</a>
+    <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="hero-btn">GARANTA SEU INGRESSO</a>
     <p class="hero-lote">Lote 2 em andamento &nbsp;·&nbsp; a partir de R$ 69,90</p>
     <div class="countdown">
       <div class="cd-unit"><span class="cd-n" id="cdD">00</span><span class="cd-l">Dias</span></div>
@@ -509,7 +544,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
         <p class="qr-label">Seu ingresso é</p>
         <p class="qr-name" id="qrName">COPO CHEIO</p>
         <p class="qr-desc" id="qrDesc"></p>
-        <a id="qrCta" href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="qr-cta">QUERO ESSE ↗</a>
+        <a id="qrCta" href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="qr-cta">QUERO ESSE ↗</a>
       </div>
     </div>
   </div>
@@ -529,7 +564,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
         <ul class="t-feats"><li>50 Fichas de degustação</li><li>Copo colecionável</li><li>Água à vontade</li></ul>
         <p class="t-price">R$ 289,90</p>
         <p class="t-note">Lote 3 será R$ 309,90 — garante agora</p>
-        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
       </div>
       <div class="tcard t-verde reveal" style="transition-delay:.1s">
         <img src="uploads/geração de arquivos (7).png" alt="Meio Copo" class="t-name-img">
@@ -538,7 +573,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
         <ul class="t-feats"><li>25 Fichas de degustação</li><li>Copo colecionável</li><li>Água à vontade</li></ul>
         <p class="t-price">R$ 179,90</p>
         <p class="t-note">&nbsp;</p>
-        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
       </div>
       <div class="tcard t-cyan reveal" style="transition-delay:.2s">
         <img src="uploads/geração de arquivos (6).png" alt="Copo Seco" class="t-name-img">
@@ -547,7 +582,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
         <ul class="t-feats"><li>Sem fichas inclusas</li><li>Copo colecionável</li><li>Água à vontade</li><li>Fichas de degustação avulsas no evento</li></ul>
         <p class="t-price">R$ 69,90</p>
         <p class="t-note">&nbsp;</p>
-        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="t-btn">QUERO ESSE ↗</a>
       </div>
     </div>
     <p class="fichas-note reveal">Cada ficha de degustação dá direito a uma dose de 120ml. As cervejas custarão de 1 a 3 fichas cada, sendo 3 fichas as com mais de 8,5% ABV.</p>
@@ -557,14 +592,14 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
         <p>+R$ 30 em qualquer ingresso · Entrada às 13h · Fila zero · A primeira IPA do dia é sua</p>
         <small>62 pessoas já escolheram o BeerGeek. São Paulo não espera.</small>
       </div>
-      <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="bg-btn">ADICIONE AO SEU INGRESSO ↗</a>
+      <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="bg-btn">ADICIONE AO SEU INGRESSO ↗</a>
     </div>
     <div class="fichas-extra reveal">
       <div class="fichas-extra-left">
         <h4>FICHAS EXTRA!</h4>
         <p>Customize ainda mais a sua experiência, adicionando um pacote de fichas extra, no momento da compra do ingresso, com até <strong style="color:var(--amarelo)">40% de desconto</strong>.</p>
       </div>
-      <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener" class="fichas-extra-btn">ADICIONAR FICHAS ↗</a>
+      <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener" class="fichas-extra-btn">ADICIONAR FICHAS ↗</a>
     </div>
     <table class="ctable reveal">
       <thead>
@@ -867,7 +902,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
         <a href="IPA Day SP - Fotos.html">Fotos da edição 2025</a>
       </div>
       <div class="foot-cta">
-        <a href="https://eventiza.com.br/evento/ipa-day-sp-2026" target="_blank" rel="noopener">GARANTA SEU INGRESSO ↗</a>
+        <a href="https://eventiza.com.br/evento/ipa-day-sp-2027" target="_blank" rel="noopener">GARANTA SEU INGRESSO ↗</a>
       </div>
     </div>
     <div class="foot-bot">
@@ -882,7 +917,7 @@ footer{background:rgba(12,12,12,.92);border-top:1px solid rgba(242,238,232,.07)}
 const TARGET = new Date('2026-08-08T14:00:00-03:00');
 function tick() {
   const diff = TARGET - Date.now();
-  if (diff <= 0) { document.querySelector('.countdown').innerHTML = '<p style="font-family:var(--fi);color:var(--rosa);letter-spacing:.1em;font-size:20px">ACONTECENDO AGORA!</p>'; return; }
+  if (diff <= 0) { document.querySelector('.countdown').innerHTML = '<p style="font-family:var(--fi);color:var(--rosa);letter-spacing:.1em;font-size:20px">EDIÇÃO 2026 ENCERRADA</p>'; return; }
   const d = Math.floor(diff/86400000), r1 = diff%86400000;
   const h = Math.floor(r1/3600000), r2 = r1%3600000;
   const m = Math.floor(r2/60000), s = Math.floor((r2%60000)/1000);
